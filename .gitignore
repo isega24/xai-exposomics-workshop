@@ -1,0 +1,6 @@
+.DS_Store
+.atl/
+odd/
+__pycache__/
+.venv/
+material/

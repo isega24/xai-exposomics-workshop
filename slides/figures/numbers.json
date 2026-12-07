@@ -1,0 +1,245 @@
+{
+  "basics": {
+    "imbalance": {
+      "cases": 50,
+      "n": 1000,
+      "tail_cut": 4.533323919148971
+    },
+    "missing": {
+      "rows": 12,
+      "both_blocks": 2,
+      "complete": 1
+    }
+  },
+  "metrics": {
+    "toy": {
+      "0.7": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 3,
+        "tn": 94,
+        "recall": 0.4,
+        "precision": 0.6666666666666666,
+        "accuracy": 0.96
+      },
+      "0.5": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 2,
+        "tn": 90,
+        "recall": 0.6,
+        "precision": 0.375,
+        "accuracy": 0.93
+      },
+      "0.3": {
+        "tp": 4,
+        "fp": 15,
+        "fn": 1,
+        "tn": 80,
+        "recall": 0.8,
+        "precision": 0.21052631578947367,
+        "accuracy": 0.84
+      }
+    },
+    "cohort": {
+      "n": 100,
+      "cases": 5,
+      "non_cases": 95
+    },
+    "trivial": {
+      "accuracy": 0.95,
+      "recall": 0.0
+    },
+    "rarity": {
+      "prevalence": 0.05,
+      "auc": 0.8521733276673804,
+      "ap": 0.31245304397243384,
+      "point": {
+        "recall": 0.5026737967914439,
+        "fpr": 0.05638604773144506,
+        "precision": 0.3042071197411003,
+        "tp": 94,
+        "fp": 215
+      }
+    },
+    "regression": {
+      "mae_all": 0.5163496951506462,
+      "mae_top": 1.3345525423886124,
+      "top_share": 0.1
+    },
+    "simpson": {
+      "cohort A": -0.5813339587530223,
+      "cohort B": -0.5967049930951678,
+      "pooled": 0.8033213670262024
+    }
+  },
+  "explain": {},
+  "toolbox": {
+    "permutation": {
+      "auc": 0.8328018280433909,
+      "drop": {
+        "PFAS": 0.2535386952591402,
+        "fibre": 0.0713231970670952,
+        "green space": 0.007982623543591772,
+        "random 1": 0.0017282292085174732,
+        "random 2": 0.008203595821615079
+      }
+    },
+    "lime": {
+      "coef_pfas": 0.24876114925122905,
+      "coef_fibre": -0.2961886649274851
+    },
+    "game": {
+      "phi": {
+        "A": 24.0,
+        "B": 14.0,
+        "C": -4.0
+      },
+      "prize": 34,
+      "synergy": 10,
+      "penalty": 6,
+      "orders": 6,
+      "solo": {
+        "A": 20,
+        "B": 10,
+        "C": 0
+      }
+    },
+    "shap": {
+      "phi": {
+        "P": 0.21000000000000005,
+        "F": -0.02000000000000001,
+        "G": 0.08000000000000002
+      },
+      "base": 0.05,
+      "prediction": 0.32,
+      "gain_min": 0.15,
+      "gain_max": 0.27
+    },
+    "pdp": {
+      "ice_curves": 30
+    },
+    "counterfactual": {
+      "nearest": [
+        0.11904761904761907,
+        0.09398496240601473
+      ],
+      "pfas_only": [
+        -0.3822055137844611,
+        -0.3
+      ],
+      "fibre_only": [
+        0.45,
+        0.35714285714285676
+      ]
+    },
+    "formulas": [
+      "counterfactual",
+      "lime",
+      "pdp",
+      "permutation",
+      "shap"
+    ]
+  },
+  "exposomics": {
+    "instability": {
+      "tops": [
+        [
+          "PFAS",
+          "NO2",
+          "exposure 15",
+          "fibre",
+          "BPA"
+        ],
+        [
+          "PFAS",
+          "exposure 43",
+          "BPA",
+          "exposure 15",
+          "exposure 16"
+        ],
+        [
+          "PFAS",
+          "exposure 48",
+          "exposure 43",
+          "exposure 15",
+          "BPA"
+        ],
+        [
+          "PFAS",
+          "fibre",
+          "PM2.5",
+          "exposure 43",
+          "exposure 15"
+        ],
+        [
+          "PFAS",
+          "fibre",
+          "exposure 15",
+          "BPA",
+          "exposure 49"
+        ]
+      ],
+      "lead": "PFAS",
+      "lead_kept": 5,
+      "distinct_rest": 9,
+      "signals": [
+        "PFAS",
+        "NO2",
+        "fibre",
+        "cotinine",
+        "BPA"
+      ],
+      "noise_rest": 5,
+      "n": 150,
+      "p": 50,
+      "resamples": 5
+    },
+    "correlated": {
+      "corr": 0.9447652237048204,
+      "pfos_share": [
+        0.0,
+        0.4171220036672585,
+        0.7168256315694651
+      ],
+      "r2": [
+        0.42997903631739154,
+        0.4673900658178266,
+        0.4495642682247689
+      ],
+      "share_range": [
+        0.0,
+        0.7168256315694651
+      ],
+      "resamples": 50
+    },
+    "blocks": {
+      "r2": 0.5590403520677656,
+      "blocks": {
+        "exposome": 0.17521908828344784,
+        "metabolome": 0.8787239674021634,
+        "proteome": 0.15537092869629388
+      },
+      "top_single": [
+        "PFAS",
+        "protein 1",
+        "metabolite 56",
+        "metabolite 35",
+        "metabolite 44",
+        "metabolite 59",
+        "metabolite 48",
+        "metabolite 14"
+      ],
+      "best_metabolite": 0.01997168143270429,
+      "n_metabolites": 60,
+      "n_proteins": 15
+    },
+    "causal": {}
+  },
+  "trust": {
+    "auc": 0.8328018280433909,
+    "auc_null": 0.4768027311130759,
+    "max_drop_null": 0.02926061007957557,
+    "drop_pfas": 0.2535386952591402
+  }
+}
